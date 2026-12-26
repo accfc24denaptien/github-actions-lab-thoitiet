@@ -2,16 +2,16 @@
 
 ## Da Lat
 
-🌡 Temperature: 22.0 °C
+🌡 Temperature: 22.3 °C
 
-💧 Humidity: 73 %
+💧 Humidity: 64 %
 
-🌬 Wind: 20.0 km/h
+🌬 Wind: 26.6 km/h
 
 ---
 
 Updated
 
-2026-12-25 07:28 UTC
+2026-12-26 07:01 UTC
 
 Generated automatically by GitHub Actions.
